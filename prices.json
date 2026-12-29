@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29",
+  "notice": "Pharmacy prices without the consultation fee, read from the public pages of the named source on 2026-12-29. The date is the one the source gives.",
+  "markets": {
+    "KR": {
+      "currency": "KRW",
+      "source": "나만의닥터",
+      "products": [
+        {
+          "productId": "wegovy_injection",
+          "pack": "pen",
+          "doses": [
+            {
+              "strengthMg": 0.25,
+              "lowestMinor": 210000,
+              "averageMinor": 242850,
+              "places": 1752,
+              "date": "2026-12-29",
+              "url": "https://my-doctor.io/medical-cost/%EC%9C%84%EA%B3%A0%EB%B9%84-0.25mg"
+            },
+            {
+              "strengthMg": 0.5,
+              "lowestMinor": 224000,
+              "averageMinor": 260660,
+              "places": 1758,
+              "date": "2026-12-29",
+              "url": "https://my-doctor.io/medical-cost/%EC%9C%84%EA%B3%A0%EB%B9%84-0.5mg"
+            },
+            {
+              "strengthMg": 1,
+              "lowestMinor": 244000,
+              "averageMinor": 281380,
+              "places": 1740,
+              "date": "2026-12-29",
+              "url": "https://my-doctor.io/medical-cost/%EC%9C%84%EA%B3%A0%EB%B9%84-1.0mg"
+            },
+            {
+              "strengthMg": 1.7,
+              "lowestMinor": 319000,
+              "averageMinor": 356080,
+              "places": 1693,
+              "date": "2026-12-29",
+              "url": "https://my-doctor.io/medical-cost/%EC%9C%84%EA%B3%A0%EB%B9%84-1.7mg"
+            },
+            {
+              "strengthMg": 2.4,
+              "lowestMinor": 365000,
+              "averageMinor": 406530,
+              "places": 1729,
+              "date": "2026-12-29",
+              "url": "https://my-doctor.io/medical-cost/%EC%9C%84%EA%B3%A0%EB%B9%84-2.4mg"
+            }
+          ]
+        },
+        {
+          "productId": "mounjaro_injection",
+          "pack": "box",
+          "doses": [
+            {
+              "strengthMg": 2.5,
+              "lowestMinor": 268000,
+              "averageMinor": 295790,
+              "places": 2566,
+              "date": "2026-12-29",
+              "url": "https://my-doctor.io/medical-cost/%EB%A7%88%EC%9A%B4%EC%9E%90%EB%A1%9C-2.5mg"
+            },
+            {
+              "strengthMg": 5,
+              "lowestMinor": 360000,
+              "averageMinor": 390170,
+              "places": 2553,
+              "date": "2026-12-29",
+              "url": "https://my-doctor.io/medical-cost/%EB%A7%88%EC%9A%B4%EC%9E%90%EB%A1%9C-5mg"
+            },
+            {
+              "strengthMg": 7.5,
+              "lowestMinor": 510000,
+              "averageMinor": 543880,
+              "places": 2246,
+              "date": "2026-12-29",
+              "url": "https://my-doctor.io/medical-cost/%EB%A7%88%EC%9A%B4%EC%9E%90%EB%A1%9C-7.5mg"
+            },
+            {
+              "strengthMg": 10,
+              "lowestMinor": 510000,
+              "averageMinor": 543360,
+              "places": 2016,
+              "date": "2026-12-29",
+              "url": "https://my-doctor.io/medical-cost/%EB%A7%88%EC%9A%B4%EC%9E%90%EB%A1%9C-10mg"
+            },
+            {
+              "strengthMg": 12.5,
+              "lowestMinor": 660000,
+              "averageMinor": 700870,
+              "places": 1331,
+              "date": "2026-12-29",
+              "url": "https://my-doctor.io/medical-cost/%EB%A7%88%EC%9A%B4%EC%9E%90%EB%A1%9C-12.5mg"
+            },
+            {
+              "strengthMg": 15,
+              "lowestMinor": 660000,
+              "averageMinor": 700870,
+              "places": 1266,
+              "date": "2026-12-29",
+              "url": "https://my-doctor.io/medical-cost/%EB%A7%88%EC%9A%B4%EC%9E%90%EB%A1%9C-15mg"
+            }
+          ]
+        },
+        {
+          "productId": "saxenda_injection",
+          "pack": "pen",
+          "doses": [
+            {
+              "strengthMg": null,
+              "lowestMinor": 80000,
+              "averageMinor": 94030,
+              "places": 578,
+              "date": "2026-12-22",
+              "url": "https://my-doctor.io/medical-cost/%EC%82%AD%EC%84%BC%EB%8B%A4"
+            }
+          ]
+        },
+        {
+          "productId": "kr_efpeglenatide",
+          "pack": "box",
+          "doses": [
+            {
+              "strengthMg": 2,
+              "lowestMinor": 60000,
+              "averageMinor": 60000,
+              "places": 81,
+              "date": "2026-12-28",
+              "url": "https://my-doctor.io/medical-cost/%EC%97%90%ED%8E%98"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
